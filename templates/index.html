@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AskMyNotes</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main>
+    <h1>AskMyNotes</h1>
+    <p class="sub">Upload a PDF, ask a question, see which pages the answer came from.</p>
+
+    <form id="upload-form" class="row">
+      <input type="file" id="pdf" accept=".pdf" required>
+      <button>Upload</button>
+    </form>
+    <p id="status" role="status"></p>
+
+    <div id="chat"></div>
+
+    <form id="ask-form" class="row">
+      <input type="text" id="question" placeholder="Ask about your PDF" required>
+      <button id="ask-btn" disabled>Ask</button>
+    </form>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
